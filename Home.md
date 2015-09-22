@@ -12,6 +12,8 @@ Flowgger is designed to be:
 - Fast: even though messages are systematically parsed and validated, Flowgger is orders of magnitude faster than Logstash and Fluentd.
 - Standalone: it comes as a single executable file, and doesn't require a JVM.
 
+Flowgger supports common [[Input Types|InputTypes]]: [[stdin|StdinInput]], [[UDP|UdpInput]], [[TCP|TcpInput]], [[TLS|TlsInput]] and [[Redis|RedisInput]].
+
 # Table of contents
 - [[Installation|Installation]]
 - [[Configuration|Configuration]]
