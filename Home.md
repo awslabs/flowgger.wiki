@@ -15,3 +15,4 @@ Flowgger is designed to be:
 # Table of contents
 - [[Installation|Installation]]
 - [[Configuration|Configuration]]
+- [[Input types|InputTypes]]
