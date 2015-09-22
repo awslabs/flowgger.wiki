@@ -29,7 +29,6 @@ openssl req -x509 -nodes -newkey rsa:3072 -sha256 -keyout flowgger.pem -out flow
 ```
 
 Optional properties:
-* `framing = "<splitter>"` (defaults to `line`): indicates how messages are [[split|Splitters]].
 * `timeout = <seconds>`: automatically close idle connections after the specified number of seconds. _ignored by the `tls_co` implementation_.
 * `framing = "<splitter>"` (defaults to `line`): indicates how messages are [[split|Splitters]].
 * `tls_threads = <number>`: the number of threads to use. _only for the `tls_co` implementation_.
