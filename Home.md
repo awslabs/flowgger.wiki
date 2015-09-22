@@ -11,3 +11,6 @@ Flowgger is designed to be:
 - Safe: written in Rust, without any `unsafe` code.
 - Fast: even though messages are systematically parsed and validated, Flowgger is orders of magnitude faster than Logstash and Fluentd.
 - Standalone: it comes as a single executable file, and doesn't require a JVM.
+
+# Table of contents
+- [[Installation|Installation]]
