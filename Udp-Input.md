@@ -11,4 +11,4 @@ Sending messages over UDP is simple, fast, and [surprisingly reliable](http://op
 
 Optional properties:
 
-* `listen` (defaults to `0.0.0.0:514`): the IP address and port to receive datagrams on.
+* `listen="<ip address>:<port>"` (defaults to `0.0.0.0:514`): the IP address and port to receive datagrams on.
