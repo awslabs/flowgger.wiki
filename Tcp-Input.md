@@ -19,4 +19,4 @@ listen = "127.0.0.1:514"
 Optional properties:
 * `timeout = <seconds>`: automatically close idle connections after the specified number of seconds. _ignored by the `tcp_co` implementation_.
 * `tcp_threads = <number>`: the number of threads to use. _only for the `tcp_co` implementation`_.
-* `framing="<splitter>"` (defaults to `line`): indicates how messages are [[split|Splitters]].
+* `framing = "<splitter>"` (defaults to `line`): indicates how messages are [[split|Splitters]].
