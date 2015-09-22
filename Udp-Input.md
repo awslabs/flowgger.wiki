@@ -1,4 +1,5 @@
 Messages can be received as UDP datagrams, a datagram containing exactly one message.
+This is compatible with most syslog daemons and other log collectors.
 
 ```toml
 [input]
