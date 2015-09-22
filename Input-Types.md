@@ -1,6 +1,6 @@
 Currently supported input types are:
-- [[stdin|StdinInput]]
-- [[UDP|UdpInput]]
-- [[TCP|TcpInput]]
-- [[TLS|TlsInput]]
-- [[Redis|RedisInput]]
+- [[stdin|Stdin Input]]
+- [[UDP|Udp Input]]
+- [[TCP|Tcp Input]]
+- [[TLS|Tls Input]]
+- [[Redis|Redis Input]]
