@@ -4,6 +4,6 @@ Flowgger intentionally rejects malformed entries in order to prevent undefined b
 In particular, it systematically checks that strings supposed to use UTF-8 encoding do not contain any invalid UTF-8 sequences. Records must also contain a host name and a valid timestamp.
 
 Supported parsers are:
-* [JSON (GELF)|GELF Input]
-* [LTSV|LTSV Input]
-* [RFC5424|RFC5424 Input]
+* [[JSON (GELF)|GELF Input]]
+* [[LTSV|LTSV Input]]
+* [[RFC5424|RFC5424 Input]]
