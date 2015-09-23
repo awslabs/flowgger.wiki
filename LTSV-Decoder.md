@@ -56,3 +56,48 @@ Supported types are:
 
 Pay attention to the fact that some of these values may not have a representation in the target format. For example, Javascript, hence JSON (hence GELF) can only represent values up to 2^53-1 without losing precision.
 
+LTSV automatic suffixing
+------------------------
+
+Suffixes can be automatically added to keys with non-string values, as defined by the schema.
+
+For example, Flowgger can ensure that keys with `i64` and `u64` values are always suffixed with `_long`, that keys with `f64` values are always suffixed with `_double`, and that boolean values have `_bool` suffix.
+
+This can be enabled via the configuration file:
+
+```toml
+[input.ltsv_schema]
+quantity = "u64"
+amount = "f64"
+done = "bool"
+
+[input.ltsv_suffixes]
+i64 = "_long"
+u64 = "_long"
+f64 = "_double"
+bool = "_bool"
+```
+
+In the previous example, an incoming message with the following key/value pairs:
+
+```json
+{
+    "quantity": 42,
+    "amount": 3.14,
+    "done": false
+}
+```
+
+will be automatically transformed to:
+
+```json
+{
+    "quantity_long": 42,
+    "amount_double": 3.14,
+    "done_bool": false
+}
+```
+
+This can be especially useful with ElasticSearch, that expects a fixed type for a given index.
+
+Property names will be transparently rewritten with the correct suffix for -their value type, unless they are already properly suffixed.
