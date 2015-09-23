@@ -1,4 +1,4 @@
-- [[Flowgger Home|Home]]
+- [[Home page|Home]]
 - [[Installation|Installation]]
 - [[Configuration|Configuration]]
 - [[Input types|Input Types]]
