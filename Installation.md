@@ -10,7 +10,7 @@ And copy the `target/release/flowgger` file anywhere; this is the only file you 
 
 Flowgger also includes optional support for TLS-ECDHE, which requires a modern version of LibreSSL or OpenSSL (>= 1.2.0).
 
-This has to be enabled using a "feature"
+This has to be enabled using a "feature":
 
     cargo build --release features="ecdhe"
 
