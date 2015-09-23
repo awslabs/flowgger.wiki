@@ -1,6 +1,7 @@
 [Label Tab-separated Values](http://ltsv.org/) is a simple and clever format to encode a set of key/value pairs.
 
-A key/value pair is represented by: `key:value` - The split happens right after the first column (`:`), so it is perfectly valid for a value to contain columns.
+A key/value pair is represented by: `key:value`.
+The split happens right after the first column (`:`), so it is perfectly valid for a value to contain columns.
 
 Key/value pairs are delimited by TAB characters. Therefore, keys can contain any characters with the exception of `:` and TAB, whereas values can contain any characters with the exception of TAB and the records delimiter (usually `\n`).
 
@@ -20,6 +21,8 @@ Here is an example of valid LTSV record (`\t` has to be replaced with actual TAB
 ```
 time:[2015-08-05T15:53:45.637824Z]\thost:testhostname\tname1:value1\tname 2: value 2\tn3:v3
 ```
+
+In addition to being easy to generate, LTSV is also the fastest option in Flowgger.
 
 LTSV schemas
 ------------
