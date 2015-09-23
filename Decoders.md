@@ -5,7 +5,7 @@ In particular, it systematically checks that strings supposed to use UTF-8 encod
 
 It can also perform type checking on typed values, and transform values into specific types in order to enforce a schema.
 
-Supported parsers are:
+Supported decoders are:
 * [[JSON (GELF)|GELF Decoder]]
 * [[LTSV|LTSV Decoder]]
 * [[RFC5424|RFC5424 Decoder]]
