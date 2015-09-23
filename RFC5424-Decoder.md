@@ -14,6 +14,12 @@ Structured data are optional, but supported. The above example includes two key-
 
 Pay attention to the fact that RFC 5424 requires structured data values requires proper escaping: a `\` character should be prepended to `]`, `"` and `\\` characters (not bytes, due to UTF-8 encoding).
 
-RFC5424 is more complicated that it look, slow to parse, and can be tricky to generate correctly.
+RFC5424 is more complicated than it looks, is slow to parse, and can be tricky to generate correctly.
 [[LTSV|LTSV Decoder]] may be better a choice for most scenarios.
 
+Incoming messages can be parsed according to this format by enabling it in the Flowgger configuration file:
+
+```toml
+[input]
+type = "rfc5424"
+```
