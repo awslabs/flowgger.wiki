@@ -9,6 +9,9 @@ Some common ways do so are:
 
 Flowgger input types reading a stream of messages that require to know how messages are delimited accept a `framing` property, which can be configured in the `[input]` section.
 
+Line splitter
+-------------
+
 ```toml
 framing = "line"
 ```
@@ -21,6 +24,9 @@ second_message
 third_message
 ```
 
+NUL splitter
+------------
+
 ```toml
 framing = "nul"
 ```
@@ -30,6 +36,9 @@ With the `nul` convention, a NUL byte (`\0`) is used as a delimiter. If you are 
 ```
 first_message\0second_message\0third_message\0
 ```
+
+Syslen splitter
+---------------
 
 Finally, `syslen` is required to parse syslog messages prefixed by their length. When this convention is being used, every line typically starts with a number:
 
