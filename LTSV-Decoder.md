@@ -24,6 +24,13 @@ time:[2015-08-05T15:53:45.637824Z]\thost:testhostname\tname1:value1\tname 2: val
 
 In addition to being easy to generate, LTSV is also the fastest option in Flowgger.
 
+The LTSV decoder can be enabled in the `[input]` section of Flowgger's configuration file:
+
+```toml
+[input]
+format = "ltsv"
+```
+
 LTSV schemas
 ------------
 
@@ -48,3 +55,4 @@ Supported types are:
 - `u64` (unsigned integer)
 
 Pay attention to the fact that some of these values may not have a representation in the target format. For example, Javascript, hence JSON (hence GELF) can only represent values up to 2^53-1 without losing precision.
+
