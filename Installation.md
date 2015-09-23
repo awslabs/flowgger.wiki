@@ -1,8 +1,11 @@
 The current code is written for rust-nightly (1.5.0), but also works on rust-beta (1.4.0).
+Both can be downloaded on the [Rust](https://www.rust-lang.org/) web site, or installed using [Multirust](https://github.com/brson/multirust).
 
 In addition to rust-nightly, the openssl-dev system package (or LibreSSL) is required for TLS support.
 
-After having intalled rust-nightly, compile with the usual:
+The source code can be downloaded from the [Flowgger repository](https://github.com/jedisct1/flowgger).
+
+After having installed rust-nightly, compile with the usual:
 
     cargo build --release
 
