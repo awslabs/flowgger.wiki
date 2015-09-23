@@ -4,14 +4,14 @@ The flipside of JSON's flexibility is that it doesn't encourage applications to 
 
 Graylog's [GELF](https://www.graylog.org/resources/gelf/) specification partially solves this, by adding minimal constraints to JSON-based log entries:
 
-* A value can contain an UTF-8 string, a boolean, a JavaScript number or `null`.
-* Messages MUST include a timestamp, whose key is `timestamp`, and whose value is a Unix timestamp.
-* Messages MUST include a source host name, in a string value whose key is `host`.
-* Messages MAY include a GELF version: `"version":"1.2"`.
-* Messages MAY include a short description, in a string value whose key is `short_message`.
-* Messages MAY include a long description, in a string value whose key is `full_message`.
-* Messages MAY include a severity level, as a number (from 0 to 7, matching syslog-defined levels) whose key is `level`
-* Messages MAY include any number of additional key/value pairs provided that the key starts with an underscore (`_`), so that application-provided properties cannot collide with reserved properties.
+* A value MUST contain an UTF-8 string, a boolean (`true`/`false`), a JavaScript number or `null`.
+* A message MUST include a timestamp, whose key is `timestamp`, and whose value is a Unix timestamp.
+* A message MUST include a source host name, in a string value whose key is `host`.
+* A message MAY include a GELF version: `"version":"1.2"`.
+* A message MAY include a short description, in a string value whose key is `short_message`.
+* A message MAY include a long description, in a string value whose key is `full_message`.
+* A message MAY include a severity level, as a number (from 0 to 7, matching syslog-defined levels) whose key is `level`
+* A message MAY include any number of additional key/value pairs provided that the key starts with an underscore (`_`), so that application-provided properties cannot collide with reserved properties.
 
 Example of valid GELF message:
 
