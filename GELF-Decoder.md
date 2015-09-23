@@ -16,5 +16,15 @@ Graylog's [GELF](https://www.graylog.org/resources/gelf/) specification partiall
 Example of valid GELF message:
 
 ```json
-{"version":"1.1", "host": "example.org", "short_message": "A short message that helps you identify what is going on", "full_message": "Backtrace here\n\nmore stuff", "timestamp": 1385053862.3072, "level": 1, "_user_id": 9001, "_some_info": "foo", "_some_env_var": "bar"}
+{
+"version":"1.1",
+"timestamp": 1385053862.3072,
+"host": "example.org",
+"short_message": "A short message that helps you identify what is going on",
+"full_message": "Backtrace here\n\nmore stuff",
+"level": 1,
+"_user_id": 9001,
+"_some_info": "foo",
+"_some_env_var": "bar"
+}
 ```
