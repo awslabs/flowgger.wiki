@@ -1,12 +1,23 @@
-The current code is written for rust-nightly (1.4.0), although it can work on
-rust-stable with minor changes.
+The current code is written for rust-nightly (1.5.0), but also works on rust-beta (1.4.0).
 
-In addition to rust-nightly, the openssl-dev system package (or LibreSSL) is
-required for TLS support.
+In addition to rust-nightly, the openssl-dev system package (or LibreSSL) is required for TLS support.
 
 After having intalled rust-nightly, compile with the usual:
 
     cargo build --release
 
-And copy the `target/release/flowgger` file anywhere; this is the only file
-you need.
+And copy the `target/release/flowgger` file anywhere; this is the only file you need.
+
+Flowgger also includes optional support for TLS-ECDHE, which requires a modern version of LibreSSL or OpenSSL (>= 1.2.0).
+
+This has to be enabled using a "feature"
+
+    cargo build --release features="ecdhe"
+
+It also includes optional support for using coroutines instead of dedicating a thread to each client. This requires rust-nightly and pulls additional dependencies. It can be enabled with the "coroutines" feature:
+
+    cargo build --release features="coroutines"
+
+Features can be combined"
+
+    cargo build --release features="ecdhe coroutines"
