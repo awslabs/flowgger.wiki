@@ -28,3 +28,10 @@ Example of valid GELF message:
   "_some_env_var": "bar"
 }
 ```
+
+The JSON (GELF) decoder can be selected in the `input` section of Flowgger's configuration file:
+
+```toml
+[input]
+type = "gelf"
+```
