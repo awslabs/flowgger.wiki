@@ -19,3 +19,4 @@ Flowgger supports common [[input types|Input Types]]: [[stdin|Stdin Input]], [[U
 - [[Configuration|Configuration]]
 - [[Input types|Input Types]]
 - [[Message splitters|Splitters]]
+- [[Buffering|Buffering]]
