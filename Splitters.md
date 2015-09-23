@@ -1,4 +1,4 @@
-With input types such as [[Redis|RedisInput]] or [[UDP|UdpInput]], the length of a message is already provided by the underlying protocol.
+With input types such as [[Redis|Redis Input]] or [[UDP|Udp Input]], the length of a message is already provided by the underlying protocol.
 
 However, streams of text-based records require a way to extract individual messages.
 
