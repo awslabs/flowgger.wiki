@@ -8,3 +8,7 @@ It can be enabled in the `output` section:
 [output]
 type = "debug"
 ```
+
+Optional properties:
+
+* `debug_lf = true|false`: if set to `false`, do not insert line feeds between messages.
