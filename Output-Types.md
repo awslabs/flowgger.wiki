@@ -3,5 +3,5 @@ Processed messages have to eventually be pushed to another log processor, to a m
 Flowgger's output type indicates what loader has to be used for that purpose.
 
 Currently available options are:
-* [[Debug|Debug Output]]
+* [[Stdout|Debug Output]]
 * [[Kafka|Kafka Output]]
