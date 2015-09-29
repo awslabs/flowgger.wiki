@@ -6,4 +6,5 @@
 - [[Decoders|Decoders]]
 - [[Buffering|Buffering]]
 - [[Encoders|Encoders]]
+- [[Mergers||Mergers]]
 - [[Output types|Output Types]]
