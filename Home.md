@@ -10,7 +10,8 @@ Flowgger is designed to be:
 - Fast: even though messages are systematically parsed and validated, Flowgger is orders of magnitude faster than Logstash and Fluentd.
 - Standalone: it comes as a single executable file, and doesn't require a JVM.
 
-Flowgger supports common [[input types|Input Types]]: [[stdin|Stdin Input]], [[UDP|Udp Input]], [[TCP|Tcp Input]], [[TLS|Tls Input]] and [[Redis|Redis Input]], as well as multiple [[input formats|Decoders]]: [[JSON (GELF)|GELF Decoder]], [[LTSV|LTSV Decoder]], [[Cap'n Proto|Cap'n Proto Decoder]] and [[RFC5424|RFC5424 Decoder]]. Normalized messages can be sent to Kafka, Graylog, to downstream Flowgger servers, or to other log collectors for further processing.
+Flowgger supports common [[input types|Input Types]]: [[stdin|Stdin Input]], [[UDP|Udp Input]], [[TCP|Tcp Input]], [[TLS|Tls Input]] and [[Redis|Redis Input]], as well as multiple [[input formats|Decoders]]: [[JSON (GELF)|GELF Decoder]], [[LTSV|LTSV Decoder]], [[Cap'n Proto|Cap'n Proto Decoder]] and [[RFC5424|RFC5424 Decoder]].
+Normalized messages can be sent to Kafka, Graylog, to downstream Flowgger servers, or load balanced to other log collectors for further processing.
 
 # Table of contents
 - [[Installation|Installation]]
