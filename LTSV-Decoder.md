@@ -11,7 +11,7 @@ Generating LTSV records is extremely fast and easy. Values containing TAB charac
 
 Flowgger expects LTSV records to match some very basic constraints:
 
-* A message MUST include a timestamp, under a key named `time`. The timestamp can be expressed in RFC 3339 format or in English format.
+* A message MUST include a timestamp, under a key named `time`. The timestamp can be expressed in RFC 3339 format, as a Unix timestamp, or in English format.
 * A message MUST include a source host name, under the key `host`.
 * A message MAY include a description, under the key `message`.
 * A message MAY include a severity level, as a number (between 0 and 7, matching syslog severity levels), under the key `level`.
