@@ -7,7 +7,7 @@ Graylog's [GELF](https://www.graylog.org/resources/gelf/) specification partiall
 * A value MUST contain an UTF-8 string, a boolean (`true`/`false`), a JavaScript number or `null`.
 * A message MUST include a timestamp, whose key is `timestamp`, and whose value is a Unix timestamp.
 * A message MUST include a source host name, in a string value whose key is `host`.
-* A message MAY include a GELF version: `"version":"1.2"`.
+* A message MAY include a GELF version: `"version":"1.1"`.
 * A message MAY include a short description, in a string value whose key is `short_message`.
 * A message MAY include a long description, in a string value whose key is `full_message`.
 * A message MAY include a severity level, as a number (from 0 to 7, matching syslog-defined levels) whose key is `level`
