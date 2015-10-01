@@ -30,4 +30,4 @@ Docker images
 
 Pre-built [Flowgger Docker images](https://hub.docker.com/r/jedisct1/flowgger/) are available on the Docker Hub.
 
-They are linked against LibreSSL and include all the optional features.
+In these images, Flowgger is linked against LibreSSL and includes all optional features.
