@@ -25,7 +25,9 @@ Features can be combined"
 
     cargo build --release features="ecdhe coroutines"
 
-Docker image
-------------
+Docker images
+-------------
 
 Pre-built [Flowgger Docker images](https://hub.docker.com/r/jedisct1/flowgger/) are available on the Docker Hub.
+
+They are linked against LibreSSL and include all the optional features.
