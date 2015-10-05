@@ -1,7 +1,7 @@
 The current code is written for rust-nightly (1.5.0), but also works on rust-beta (1.4.0).
 Both can be downloaded on the [Rust](https://www.rust-lang.org/) web site, or installed using [Multirust](https://github.com/brson/multirust).
 
-In addition to rust-nightly, the openssl-dev system package (or LibreSSL) is required for TLS support.
+In addition to rust-nightly, the openssl-dev system package (or LibreSSL) is required for TLS support, as well as the Snappy library (`libsnappy-dev`) for Kafka support.
 
 The source code can be downloaded from the [Flowgger repository](https://github.com/jedisct1/flowgger).
 
@@ -20,6 +20,8 @@ This has to be enabled using a "feature":
 It also includes optional support for using coroutines instead of dedicating a thread to each client. This requires rust-nightly and pulls additional dependencies. It can be enabled with the "coroutines" feature:
 
     cargo build --release features="coroutines"
+
+Support for Kafka is compiled in by default, but is optional. If Kafka is not required, it can be disabled with the `without_kafka` feature in order to remove the `libsnappy` dependency and reduce the executable size.
 
 Features can be combined"
 
