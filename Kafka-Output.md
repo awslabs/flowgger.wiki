@@ -16,4 +16,4 @@ Option properties:
 * `kafka_timeout = <milliseconds>`: give up after Kafka has been unreachable for <milliseconds> milliseconds.
 * `kafka_coalesce = <number>`: with `kafka_coalesce` set to `<number>`, writes to Kafka will happen in batches of
 `<number>` records. If your traffic rate is fairly high, setting this to `10000` is a reasonable ballpark figure. However, Flowgger always waits for a full batch to be buffered before sending it to Kafka. When debugging or if your incoming traffic rate is low, you should disable coalescing by setting `kafka_coalesce` to `1`.
-* `kafka_compression = "none|gzip|snappy"`: enable Kafka compression. This reduces the bandwidth requirements, but is way more taxing on the CPU.
+* `kafka_compression = "none|gzip|snappy"`: enable Kafka compression. This reduces bandwidth requirements, but is way more taxing on the CPU.
