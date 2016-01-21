@@ -15,7 +15,7 @@ Flowgger also includes optional support for TLS-ECDHE, which requires a modern v
 
 This has to be enabled using a "feature":
 
-    cargo build --release features="ecdhe"
+    cargo build --release features="ecdh"
 
 It also includes optional support for using coroutines instead of dedicating a thread to each client. This requires rust-nightly and pulls additional dependencies. It can be enabled with the "coroutines" feature:
 
@@ -25,7 +25,7 @@ Support for Kafka is compiled in by default, but is optional. If Kafka is not re
 
 Features can be combined"
 
-    cargo build --release features="ecdhe coroutines"
+    cargo build --release features="ecdh coroutines"
 
 Docker images
 -------------
