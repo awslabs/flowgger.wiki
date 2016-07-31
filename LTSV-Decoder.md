@@ -19,7 +19,7 @@ Flowgger expects LTSV records to match some very basic constraints:
 
 Here is an example of valid LTSV record (`\t` has to be replaced with actual TAB characters):
 ```
-time:[2015-08-05T15:53:45.637824Z]\thost:testhostname\tname1:value1\tname 2: value 2\tn3:v3
+time:1469996508\thost:testhostname\tname1:value1\tname 2: value 2\tn3:v3
 ```
 
 In addition to being easy to generate, LTSV is also the fastest option in Flowgger.
