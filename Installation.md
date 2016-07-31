@@ -1,5 +1,5 @@
 The current code is written for rust-nightly (1.12.0), but also works on rust-beta (1.11.0).
-Both can be downloaded on the [Rust](https://www.rust-lang.org/) web site, or installed using [Multirust](https://github.com/brson/multirust) or [rustup](https://github.com/rust-lang-nursery/rustup.rs).
+Both can be downloaded on the [Rust](https://www.rust-lang.org/) web site, or installed using [rustup](https://www.rustup.rs/).
 
 In addition to rust-nightly, the openssl-dev system package (or LibreSSL) is required for TLS support, as well as the Snappy library (`libsnappy-dev`) for Kafka support.
 
