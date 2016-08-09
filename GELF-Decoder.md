@@ -13,6 +13,8 @@ Graylog's [GELF](https://www.graylog.org/resources/gelf/) specification partiall
 * A message MAY include a severity level, as a number (from 0 to 7, matching syslog-defined levels) whose key is `level`
 * A message MAY include any number of additional key/value pairs provided that the key starts with an underscore (`_`), so that application-provided properties cannot collide with reserved properties.
 
+The GELF specification tolerates straight `\n` in messages, even though the JSON specification requires them to be escaped. As a result, Flowgger accepts both representations, but valid (escaped) JSON strings are faster to parse.
+
 Example of valid GELF message:
 
 ```json
@@ -21,7 +23,7 @@ Example of valid GELF message:
   "timestamp": 1385053862.3072,
   "host": "example.org",
   "short_message": "A short message that helps you identify what is going on",
-  "full_message": "Backtrace here\n\nmore stuff",
+  "full_message": "Backtrace here\\n\\nmore stuff",
   "level": 1,
   "_user_id": 9001,
   "_some_info": "foo",
