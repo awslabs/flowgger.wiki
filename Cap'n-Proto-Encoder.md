@@ -5,6 +5,7 @@ It can be selected in the `[output]` section of the configuration file:
 ```toml
 [output]
 format = "capnp"
+framing = "capnp"
 ```
 
 Records are serialized using the [record.capnp file](https://github.com/jedisct1/flowgger/blob/master/record.capnp).
@@ -13,6 +14,7 @@ Additional key/value pairs can be unconditionally added to all messages with a `
 ```toml
 [output]
 format = "capnp"
+framing = "capnp"
 [output.capnp_extra]
 x-header1 = "x-header1 value"
 x-header2 = "x-header2 value"
