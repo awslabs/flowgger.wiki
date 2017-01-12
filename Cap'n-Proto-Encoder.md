@@ -8,3 +8,12 @@ format = "capnp"
 ```
 
 Records are serialized using the [record.capnp file](https://github.com/jedisct1/flowgger/blob/master/record.capnp).
+
+Additional key/value pairs can be unconditionally added to every messages with a `[output.capnp_extra]` section:
+```toml
+[output]
+format = "capnp"
+[output.capnp_extra]
+x-header1 = "x-header1 value"
+x-header2 = "x-header2 value"
+```
