@@ -1,4 +1,4 @@
-The current code is written for rust-nightly (1.16), but also works on rust-beta and -stable.
+The current code is written for rust-nightly.
 
 Both can be downloaded on the [Rust](https://www.rust-lang.org/) web site, or installed using [rustup](https://www.rustup.rs/).
 
