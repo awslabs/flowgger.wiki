@@ -12,7 +12,7 @@ After having installed rust-nightly, compile with the usual:
 
 And copy the `target/release/flowgger` file anywhere; this is the only file you need.
 
-Flowgger also includes optional support for TLS-ECDHE, which requires a modern version of LibreSSL or OpenSSL (>= 1.2.0).
+Flowgger also includes optional support for TLS-ECDHE, which requires a modern version of LibreSSL or OpenSSL (>= 1.0.2).
 
 This has to be enabled using a "feature":
 
